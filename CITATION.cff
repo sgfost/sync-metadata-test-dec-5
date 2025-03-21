@@ -1,0 +1,19 @@
+abstract: testing the automatic metadata extraction of GitHub Sync
+authors:
+- affiliation: Arizona State University
+  email: comsesadmin@mailinator.com
+  family-names: User
+  given-names: Admin
+cff-version: 1.2.0
+date-released: '2025-03-21'
+identifiers:
+- type: url
+  value: http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/
+keywords:
+- test
+license: MIT
+message: If you use this software, please cite it using the metadata from this file.
+title: Sync Metadata Test
+type: software
+url: http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/
+version: 1.0.1

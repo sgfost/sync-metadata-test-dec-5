@@ -1,0 +1,58 @@
+{
+  "@id": "http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/",
+  "url": "http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/",
+  "name": "Sync Metadata Test",
+  "@type": "SoftwareSourceCode",
+  "author": [
+    {
+      "@id": "http://localhost:8000/users/3325/",
+      "@type": "Person",
+      "email": "comsesadmin@mailinator.com",
+      "givenName": "Admin",
+      "familyName": "User",
+      "affiliation": {
+        "@id": "https://ror.org/03efmqc40",
+        "url": "https://www.asu.edu",
+        "name": "Arizona State University",
+        "@type": "Organization",
+        "identifier": "https://ror.org/03efmqc40"
+      }
+    }
+  ],
+  "license": {
+    "url": "https://opensource.org/licenses/MIT",
+    "name": "MIT",
+    "@type": "CreativeWork"
+  },
+  "version": "1.0.1",
+  "@context": "https://w3id.org/codemeta/3.0",
+  "keywords": [
+    "test"
+  ],
+  "publisher": {
+    "@id": "https://ror.org/015bsfc29",
+    "url": "https://www.comses.net",
+    "name": "CoMSES Net",
+    "@type": "Organization"
+  },
+  "identifier": "http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/",
+  "dateCreated": "2025-03-21",
+  "description": "testing the automatic metadata extraction of GitHub Sync",
+  "downloadUrl": "http://localhost:8000/codebases/2f6ef92c-0fc8-482c-8dd4-67166b24caaf/releases/1.0.1/download/",
+  "dateModified": "2025-12-05",
+  "releaseNotes": "This should appear in the release notes in the CML record!\n\nsmall update to release notes that will make it into codemeta",
+  "copyrightYear": 2025,
+  "datePublished": "2025-03-21",
+  "operatingSystem": "linux",
+  "runtimePlatform": [
+    "ABM R",
+    "RStudio"
+  ],
+  "applicationCategory": "Computational Model",
+  "programmingLanguage": [
+    {
+      "name": "r",
+      "@type": "ComputerLanguage"
+    }
+  ]
+}
